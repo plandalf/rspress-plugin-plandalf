@@ -1,0 +1,14 @@
+{
+  "name": "rspress-plugin-plandalf",
+  "version": "1.0.0",
+  "description": "Buy buttons, inline Checkouts and Deadline timers for Rspress MDX",
+  "author": "Plandalf",
+  "license": "MIT",
+  "repository": "github:plandalf/rspress-plugin-plandalf",
+  "keywords": ["rspress-plugin","rspress","plandalf","checkout","mdx"],
+  "type": "module",
+  "exports": {".":"./index.js","./components":"./components.js"},
+  "files": ["loader.js","index.d.ts","index.js","client.js","components.js","markup.js","components","logo.png","CHANGELOG.md"],
+  "peerDependencies": {"@rspress/core":"^2.2.0","react":"^19"},
+  "scripts": {"test":"node --test test.js","lint":"for f in *.js components/*.js; do node --check $f || exit 1; done"}
+}
